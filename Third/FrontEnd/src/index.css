@@ -1,0 +1,27 @@
+@import "tailwindcss";
+.USERICON{
+     background: linear-gradient(270deg, #00f, #0f0);
+  background-size: 400% 400%;
+  animation: gradientMove 2s ease infinite;
+ 
+
+
+  
+}
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+.my-btn{
+   margin-top: 20px;
+    background: #0056b3;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background .3s;
+}

@@ -1,0 +1,14 @@
+html,body{
+    width: 100%;
+}
+.sev3h1{
+    font-size: 45px;
+    font-weight: 300;
+    padding: 19px;
+}
+.sev3hp{
+    font-size: 24px;
+    font-weight: 200;
+    padding: 19px;
+    color: black;
+}

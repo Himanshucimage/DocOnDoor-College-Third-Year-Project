@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+* {
+    font-family: 'Poppins', Helvetica, Arial, sans-serif;
+    
+}
+@media (max-width: 639px) {
+  .mobile-stack {
+    width: 100% !important;
+    /* height: 100% !important; */
+    flex-direction: column !important;
+  }
+  .wfull{
+    width: 100% !important;
+  }
+}

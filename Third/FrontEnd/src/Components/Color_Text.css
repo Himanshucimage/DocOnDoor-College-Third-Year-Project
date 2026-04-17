@@ -1,0 +1,36 @@
+
+.gradient-text {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    /* margin-top: 20%; */
+    background: linear-gradient(45deg, #007BFF, #20C997, #28A745, #5BC0DE);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: gradientAnimation 5s ease infinite;
+  }
+  .gradient-text1 {
+    font-size: 35px;
+    font-weight: bold;
+    text-align: center;
+    /* margin-top: 20%; */
+    background: linear-gradient(45deg,#4cf966, #1E3A8A, #9333EA, #6366F1, #2563EB);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: gradientAnimation 5s ease infinite;
+  }
+  
+  @keyframes gradientAnimation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  

@@ -1,0 +1,45 @@
+/* html,body{
+    width: 100%;
+} */
+.home3-div1{
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+    width: 20%;
+    padding: 20px;
+    border-radius: 7px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer; /* Optional: makes it more interactive */
+    animation: slideIn 1s ease-out forwards;
+
+}
+
+.home3-div1:hover{
+    transform: translate(10px, -10px); /* Moves slightly */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.7);
+}
+
+.imagediv{
+  /* border: 2px solid black; */
+}
+.imagediv img{
+    max-width: 120px;
+}
+.Main_Home3{
+    padding: 45px;
+}
+
+@media (max-width:755px){
+    .Main_Home3{
+        flex-direction: column;
+        gap: 20px;
+        
+    }
+    .home3-div1{
+        width: 100%;
+    }
+}

@@ -1,0 +1,68 @@
+/* body{
+  background-image: url('https://plus.unsplash.com/premium_photo-1692132043437-9244f9da973a?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    
+} */
+.how1-img{
+  background-image: url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2158&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+  height: 100%;
+  width: 100%;
+  /* z-index: -17; */
+  position: relative;
+  border: 2px solid black;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.booking-container {
+
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    /* background: #f0f8ff; */
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.8);
+    text-align: center;
+    backdrop-filter: blur(20px);
+  
+    
+  }
+  
+  h2 {
+    color: #0056b3;
+  }
+  
+  .booking-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: left;
+  }
+  
+  input, select {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  button {
+    margin-top: 20px;
+    background: #0056b3;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+  }
+  
+  button:hover {
+    background: #003d82;
+  }
+  

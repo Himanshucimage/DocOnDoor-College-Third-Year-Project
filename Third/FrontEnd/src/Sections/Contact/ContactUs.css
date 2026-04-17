@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+  }
+  
+  .contact-info, .contact-form {
+    flex: 1;
+    min-width: 300px;
+    margin: 20px;
+  }
+  
+  .contact-info h2,
+  .contact-form h2 {
+    color: #002F6C;
+  }
+  
+  .info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .info-item img {
+    width: 24px;
+    margin-right: 10px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  .contact-form button {
+    padding: 12px 25px;
+    background-color: #002F6C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contact-form button:hover {
+    background-color: #0147a5;
+  }
+  
+  .contact-image {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+  }
+/* Tablet devices (768px and below) */
+@media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      padding: 20px 10px;
+    }
+  
+    .contact-info,
+    .contact-form {
+      margin: 10px 0;
+    }
+  
+    .contact-image {
+      margin-top: 10px;
+    }
+  }
+  
+  /* Mobile devices (480px and below) */
+  @media (max-width: 480px) {
+    .contact-info h2,
+    .contact-form h2 {
+      font-size: 20px;
+    }
+  
+    .info-item span {
+      font-size: 14px;
+    }
+  
+    .contact-form input,
+    .contact-form textarea {
+      font-size: 14px;
+      padding: 10px;
+    }
+  
+    .contact-form button {
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+    }
+  
+    .contact-image {
+      width: 100%;
+      height: auto;
+    }
+  }
+    

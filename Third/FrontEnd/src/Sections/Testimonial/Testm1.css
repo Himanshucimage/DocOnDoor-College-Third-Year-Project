@@ -1,0 +1,88 @@
+html,
+body {
+    width: 100%;
+}
+
+.testm1-div1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid gray;
+    height: 55%;
+    width: 20%;
+    border-radius: 10px;
+    box-shadow: 0px 7px 8px rgb(34 39 116 / 24%);
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), 
+    box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+   
+
+}
+.testm1-div1:hover{
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.testm1-div2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    /* border: 2px solid black; */
+    height: 90%;
+    width: 93%;
+
+}
+.testm1-div2-1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    /* background-color: orange; */
+    height: 25%;
+    width: 85%;
+}
+.testm1-div2-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* border: 2px solid black; */
+    height: 75%;
+    width: 95%;
+}
+.testm1-div2-2>h2{
+    height: 64%;
+    border: 2px solid;
+    width: 90%;
+    text-align: center;
+    border: none;
+}
+.testm-space{
+    /* border: 2px solid black; */
+    height: 100%;
+    width: 60vh;
+}
+.test-logo-img{
+background-image: url('https://cdn-icons-png.flaticon.com/128/18573/18573493.png');    background-size: contain;
+    background-repeat: no-repeat;
+    height: 75%;
+    width:90% ;
+}
+
+@media (max-width: 768px){
+
+    .testm-main-mobile{
+        padding-top: 5vh;
+          flex-direction: column;
+          gap: 2vh;
+          height: 200vh;
+       
+      }
+      
+      .testm1-div1 {
+          width: 95%;
+          height: 100%;
+      }
+      .testm1-div2-1{
+         
+      }
+}

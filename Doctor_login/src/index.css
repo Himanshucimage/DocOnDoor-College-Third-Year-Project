@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+
+body{
+
+ background-image: linear-gradient(12deg,blue,rgb(12, 119, 126)); 
+}
+.poppins-thin{
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  color: red;
+  font-style: normal;
+}
